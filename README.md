@@ -1,5 +1,7 @@
 # ZenMode MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zenmode87-zenmode-mcp-e8984627/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zenmode87-zenmode-mcp-e8984627)
+
 [ZenMode](https://www.zen-mode.io) is LinkedIn outreach software that runs in the cloud, so campaigns keep going
 with your computer off. Its remote MCP server lets an AI assistant work with your ZenMode account in plain
 language: start a free trial, find people showing buying intent, build a campaign, read replies, and pause it all.
